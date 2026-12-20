@@ -7,8 +7,7 @@ import java.util.concurrent.Callable;
  * el total de páginas impresas por esta impresora.
  */
 
-public class Impresora implements Callable<Integer> {
-
+/*
     private final ServidorImpresion servidor;
     private final String nombre;
 
@@ -39,4 +38,4 @@ public class Impresora implements Callable<Integer> {
         }
         return totalPaginas;
     }
-}
+}*/
